@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    background-image: url(abstr.jpg);
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.job-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 24px;
+    max-width: 1100px;
+    width: 100%;
+}
+
+.job-card {
+    background: white;
+    border-radius: 20px; 
+    padding: 24px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.job-card .card-header .logo img {
+  width: 30px;
+  height: 30px;
+  object-fit: cover; 
+  border-radius: 50%; 
+}
+
+
+.airbnb { background: #ff5a5f; color: white;width: 30px;
+  height: 30px; }
+.apple { background: #000; color: white; width: 30px;
+  height: 30px;}
+
+.save-btn {
+    background: none;
+    border: 1px solid #eee;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    color: #888;
+    cursor: pointer;
+}
+
+.save-btn.active {
+    background: #f5f5f5;
+    color: #000;
+}
+
+.company-name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.company-name span {
+    color: #aaa;
+    font-weight: 400;
+    margin-left: 5px;
+}
+
+.job-title {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.tags span {
+    background: #f4f4f4;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    color: #555;
+    font-weight: 600;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: auto;
+}
+
+.salary {
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.salary small {
+    color: #999;
+    font-weight: 400;
+}
+
+.apply-btn {
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+/* Responsive: 1 column on small screens */
+@media (max-width: 900px) {
+    .job-container { grid-template-columns: 1fr; }
+}
